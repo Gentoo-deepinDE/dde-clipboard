@@ -1,49 +1,17 @@
 # dde-clipboard
 
-dde-clipboard is a beautifully designed and simple clipboard management component developed by Deepin Technology.
+Shared, build-ready source snapshot for the DDE 6.3 desktop.
 
-## Dependencies
-You can also check the "Depends" provided in the `debian/control` file.
+Upstream project: https://github.com/LFRon/dde-clipboard-fix
 
-### Build dependencies
-You can also check the "Build-Depends" provided in the `debian/control` file.
+This repository is **not** the upstream project page.  It exists so the same
+source tree can be consumed by both targets of this project: the Gentoo
+overlay and the Ubuntu 26.04 packaging.
 
-## Installation
+- Gentoo: https://github.com/Gentoo-deepinDE/dde-overlay
+- Ubuntu 26.04: https://github.com/Gentoo-deepinDE/ubuntu-dde
 
-### Build from source code
-
-1. Make sure you have installed all dependencies.
-```bash
-sudo apt build-dep dde-clipboard
-```
-
-2. Build
-```bash
-mkdir build
-cd build
-cmake ..
-make
-```
-
-3. Install
-```bash
-sudo make install
-```
-
-## Getting help
-
-Any usage issues can ask for help via
-
-* [Matrix](https://matrix.to/#/#deepin-community:matrix.org)
-* [Forum](https://bbs.deepin.org)
-* [WiKi](https://wiki.deepin.org/)
-* [Developer Center](https://github.com/linuxdeepin/developer-center/issues) 
-
-## Getting involved
-
-We encourage you to report issues and contribute changes
-
-- [**Contribution guide for developers**](https://github.com/linuxdeepin/developer-center/wiki/Contribution-Guidelines-for-Developers-en) 
-
-## License
-dde-clipboard is licensed under [GPL-3.0-or-later](LICENSE).
+The patches maintained in `dde-overlay` are already merged here, and the tree
+contains no `debian/` directory.  Debian packaging lives in
+`ubuntu-dde/packages/dde-clipboard/debian/`.  When the upstream project shipped
+its own README it is preserved as `README.upstream.md`; localized upstream README files are preserved as `README.upstream.<locale>.md`.
